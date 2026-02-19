@@ -26,7 +26,7 @@ export function StreamMessage({ role, content, timestamp }: StreamMessageProps) 
     const url = URL.createObjectURL(blob)
     const a = document.createElement("a")
     a.href = url
-    a.download = `neural-core-response-${Date.now()}.txt`
+    a.download = `doerr-agent-response-${Date.now()}.txt`
     document.body.appendChild(a)
     a.click()
     document.body.removeChild(a)
@@ -37,7 +37,7 @@ export function StreamMessage({ role, content, timestamp }: StreamMessageProps) 
     if (navigator.share) {
       try {
         await navigator.share({
-          title: "Neural Core Response",
+          title: "Doerr Agent Response",
           text: content,
         })
       } catch (err) {
@@ -193,7 +193,7 @@ export function StreamMessage({ role, content, timestamp }: StreamMessageProps) 
       {/* Tag */}
       <div className="flex items-center gap-2 mb-2">
         <span className="font-mono text-[10px] tracking-[0.15em] text-muted-foreground uppercase">
-          {isUser ? "USER_01" : "NEURAL_CORE"}
+          {isUser ? "USER_01" : "DOERR_AGENT"}
         </span>
         {timestamp && (
           <span className="font-mono text-[10px] text-muted-foreground/50">

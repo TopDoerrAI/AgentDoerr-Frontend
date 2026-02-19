@@ -145,7 +145,7 @@ export function NeuralCore() {
       <header className="flex items-center justify-between px-6 md:px-16 lg:px-24 py-4 border-b border-border">
         <div className="flex items-center gap-3">
           <span className="font-mono text-[11px] tracking-[0.2em] text-foreground uppercase">
-            Neural_Core
+            Doerr_Agent
           </span>
           <span className="font-mono text-[9px] text-muted-foreground/50">
             //

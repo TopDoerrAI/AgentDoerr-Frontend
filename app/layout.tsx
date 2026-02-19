@@ -15,7 +15,7 @@ const _cormorant = Cormorant_Garamond({
 });
 
 export const metadata: Metadata = {
-  title: 'Neural Core',
+  title: 'Doerr Agent',
   description: 'A sentient AI interface with surgical precision',
   generator: 'v0.app',
   icons: {
@@ -50,7 +50,7 @@ export default function RootLayout({
             __html: `
               (function() {
                 try {
-                  var theme = localStorage.getItem('neural-core-theme') || 'dark';
+                  var theme = localStorage.getItem('doerr-agent-theme') || 'dark';
                   document.documentElement.classList.add(theme);
                 } catch (e) {
                   document.documentElement.classList.add('dark');

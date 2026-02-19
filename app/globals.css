@@ -3,7 +3,7 @@
 
 @custom-variant dark (&:is(.dark *));
  
-/* Neural Core Light Theme */
+/* Doerr Agent Light Theme */
 :root {
   --background: #FAFAFA;
   --foreground: #0A0A0A;
@@ -43,14 +43,14 @@
   --sidebar-border: rgba(0, 0, 0, 0.08);
   --sidebar-ring: #3B82F6;
 
-  /* Neural Core tokens - Light */
+  /* Doerr Agent tokens - Light */
   --obsidian: rgba(255, 255, 255, 0.9);
   --obsidian-border: rgba(0, 0, 0, 0.08);
   --gradient-blue: #3B82F6;
   --gradient-violet: #8B5CF6;
 }
 
-/* Neural Core Dark Theme */
+/* Doerr Agent Dark Theme */
 .dark {
   --background: #030303;
   --foreground: #FAFAFA;
@@ -82,7 +82,7 @@
   --sidebar-border: rgba(255, 255, 255, 0.06);
   --sidebar-ring: #3B82F6;
 
-  /* Neural Core tokens - Dark */
+  /* Doerr Agent tokens - Dark */
   --obsidian: rgba(10, 10, 10, 0.8);
   --obsidian-border: rgba(255, 255, 255, 0.08);
 }
@@ -135,7 +135,7 @@
   }
   body {
     @apply bg-background text-foreground;
-    letter-spacing: -0.025em; /* Retain Neural Core specific letter-spacing */
+    letter-spacing: -0.025em; /* Doerr Agent letter-spacing */
   }
 }
 
@@ -160,7 +160,7 @@
   border: 1px solid var(--obsidian-border);
 }
 
-/* Neural orb animations */
+/* Doerr Agent orb animations */
 @keyframes orb-breathe {
   0%, 100% {
     transform: scale(1);

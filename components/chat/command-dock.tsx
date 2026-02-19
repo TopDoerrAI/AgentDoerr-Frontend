@@ -70,7 +70,7 @@ export function CommandDock({
             value={value}
             onChange={(e) => onChange(e.target.value)}
             onKeyDown={handleKeyDown}
-            placeholder="Command the Neural Core..."
+            placeholder="Command Doerr Agent..."
             disabled={disabled}
             rows={1}
             className={cn(

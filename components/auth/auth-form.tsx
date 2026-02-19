@@ -62,7 +62,7 @@ export function AuthForm({ mode }: AuthFormProps) {
 
       <header className="flex items-center justify-between px-6 md:px-16 lg:px-24 py-4 border-b border-border">
         <Link href="/" className="font-mono text-[11px] tracking-[0.2em] text-foreground uppercase hover:text-primary transition-colors">
-          Neural_Core
+          Doerr_Agent
         </Link>
       </header>
 
@@ -73,7 +73,7 @@ export function AuthForm({ mode }: AuthFormProps) {
               {isRegister ? "Create account" : "Sign in"}
             </h1>
             <p className="font-mono text-[10px] tracking-wider text-muted-foreground uppercase">
-              {isRegister ? "Join the Neural Core" : "Access the Neural Core"}
+              {isRegister ? "Join Doerr Agent" : "Access Doerr Agent"}
             </p>
           </div>
 
@@ -89,7 +89,7 @@ export function AuthForm({ mode }: AuthFormProps) {
                 onChange={(e) => setEmail(e.target.value)}
                 required
                 autoComplete="email"
-                placeholder="user@neural.core"
+                placeholder="user@doerr.agent"
                 className={cn(
                   "w-full px-4 py-3 bg-transparent border border-input",
                   "font-mono text-sm text-foreground placeholder:text-muted-foreground/50",
@@ -190,7 +190,7 @@ export function AuthForm({ mode }: AuthFormProps) {
 
       <footer className="px-6 md:px-16 lg:px-24 py-4 border-t border-border">
         <span className="font-mono text-[10px] tracking-wider text-muted-foreground/60">
-          Neural Core v2.0.1
+          Doerr Agent v2.0.1
         </span>
       </footer>
     </div>

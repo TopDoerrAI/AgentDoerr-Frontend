@@ -27,13 +27,13 @@ export function ConversationStream({ messages, isThinking = false }: Conversatio
   
   return (
     <div className="flex-1 overflow-y-auto scrollbar-neural px-6 md:px-16 lg:px-24">
-      {/* Neural Monitor - Always visible at top */}
+      {/* Status monitor - Always visible at top */}
       <NeuralMonitor isThinking={isThinking} />
       
       {isEmpty ? (
         <div className="flex flex-col items-center justify-center py-16 stagger-children">
           <p className="font-serif text-2xl text-foreground/80 mb-2">
-            Welcome to the Neural Core
+            Welcome to Doerr Agent
           </p>
           <p className="text-sm text-muted-foreground max-w-md text-center leading-relaxed">
             A new kind of intelligence, ready to assist. Begin your discourse below.
@@ -55,7 +55,7 @@ export function ConversationStream({ messages, isThinking = false }: Conversatio
             <div className="animate-drift-up">
               <div className="flex items-center gap-2 mb-2">
                 <span className="font-mono text-[10px] tracking-[0.15em] text-muted-foreground uppercase">
-                  NEURAL_CORE
+                  DOERR_AGENT
                 </span>
               </div>
               <div className="flex items-center gap-2 text-muted-foreground">

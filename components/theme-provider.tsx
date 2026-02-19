@@ -20,7 +20,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
 
   // On mount, read from localStorage and apply
   useEffect(() => {
-    const stored = localStorage.getItem("neural-core-theme") as Theme | null
+    const stored = localStorage.getItem("doerr-agent-theme") as Theme | null
     const initialTheme = stored || "dark"
     setThemeState(initialTheme)
     document.documentElement.classList.remove("light", "dark")
@@ -33,7 +33,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     setThemeState(newTheme)
     document.documentElement.classList.remove("light", "dark")
     document.documentElement.classList.add(newTheme)
-    localStorage.setItem("neural-core-theme", newTheme)
+    localStorage.setItem("doerr-agent-theme", newTheme)
   }
 
   const toggleTheme = () => {
